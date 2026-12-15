@@ -53,5 +53,5 @@ Few informations about me :
 ## 📂 Actual side-project  
 - ## 🛠️ 🔹 [Herald(ZEDD)](https://github.com/feixeth/zedd-herald) - Browser Extension
 
-- ## 🛠️ 🔹  [PulSub](https://github.com/feixeth/pulsub) - Twitch analytics
+- ## 🛠️ 🔹  [AssisTalk](https://github.com/feixeth/AssisTalk) - Enhance Nextcloud Talk UX
 
