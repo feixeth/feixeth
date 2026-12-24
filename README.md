@@ -1,7 +1,7 @@
 # 👋 Hey there, I'm Félix !
 
 Few informations about me :
-- 🔭 Beside my main job, i'm actually working on side-projects : **Herald & PulSub**.
+- 🔭 Beside my main job, i'm actually working on side-projects : **ZeddHerald/Folderwatch/AssisTalk**.
 - 🌱 **Fullstack Developper - DevSecOps Oriented**
 
 ### :computer: My stack
